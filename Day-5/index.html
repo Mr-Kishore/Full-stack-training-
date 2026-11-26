@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Advanced CSS selectors</title>
+    <style>
+        h1,
+        h2 {
+            color: navy;
+            text-align: center;
+        }
+
+        /* Descendant selector */
+        .container p {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            color: brown;
+        }
+
+        /* Child Selector */
+        .container>h2 {
+            background-color: rgb(2, 48, 2);
+            color: white;
+        }
+
+        /* attribute selector */
+        input[type="text"] {
+            border: 2px solid greenyellow;
+            padding: 8px;
+        }
+
+        /* pseudo class selector */
+        button:hover {
+            background-color: lightseagreen;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+        }
+
+        button:active {
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <H1>Advanced CSS selectors</H1>
+    <div class="container">
+        <h2>Student registration</h2>
+        <p> Enter your details in below form</p>
+        <section>
+            <p>Register for the academic year 2027-28</p>
+        </section>
+        <form>
+            <input type="text" placeholder="Enter Your name">
+            <br><br>
+            <input type="email" placeholder="Enter your email">
+            <br><br>
+            <button type="button">Submit</button>
+        </form>
+    </div>
+</body>
+
+</html>
