@@ -1,0 +1,66 @@
+body {
+    background-color: deepskyblue;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: aquamarine;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+nav {
+    background-color: burlywood;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: dotted;
+    margin: 15px;
+    font-size: 18px;
+}
+
+main {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid grey;
+}
+
+section {
+    background-color: aqua;
+    margin: 15px;
+    padding: 15px;
+    border: 1px dotted grey;
+
+}
+
+section h2 {
+    color: darkred;
+}
+
+article {
+    background-color: white;
+    margin: 10px;
+    padding: 15px;
+    border: 1px solid grey;
+}
+
+footer {
+    background-color: cadetblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
