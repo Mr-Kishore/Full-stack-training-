@@ -1,0 +1,49 @@
+<!-- Units in CSS 
+ A. Absolute Units
+ B. RElative units-->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Css units</title>
+    <style>
+        .box {
+            width: 300px;
+            height: 150px;
+            background-color: lightblue;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        html {
+            font-size: 16px;
+        }
+
+        .parent {
+            width: 80%;
+            height: 300px;
+            background-color: lightgray;
+        }
+
+        .child {
+            width: 50%;
+            height: 100px;
+            background-color: skyblue;
+            font-size: 2rem;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        this is as box
+    </div>
+    <div class="parent">
+        <div class="child">
+            relative units
+        </div>
+    </div>
+</body>
+
+</html>

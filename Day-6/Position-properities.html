@@ -1,0 +1,141 @@
+<!-- Position Properties -->
+<!DOCTYPE html>
+<html>
+<title> CSS Position Property</title>
+<style>
+    body {
+        font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        margin: 0;
+        padding: 20px;
+        background-color: whitesmoke;
+    }
+
+    h1 {
+        text-align: center;
+        color: darkblue;
+    }
+
+    h2 {
+        color: darkgreen;
+    }
+
+    .section {
+        padding: 20px;
+        margin-bottom: 30px;
+        border: 1px solid gray;
+    }
+
+    .static-box {
+        position: static;
+        width: 200px;
+        height: 80px;
+        background-color: lightcoral;
+        padding: 10px;
+    }
+
+    .relative-box {
+        position: relative;
+        top: 20px;
+        left: 30px;
+
+        width: 200px;
+        height: 80px;
+        background-color: lightcoral;
+        padding: 10px;
+    }
+
+    .parent {
+        position: relative;
+        width: 350px;
+        height: 200px;
+        background-color: lightskyblue;
+        border: 2px solid blue;
+    }
+
+    .absolute-box {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+
+        width: 130px;
+        height: 70px;
+        background-color: lightsalmon;
+        padding: 10px;
+    }
+
+    .sticky-box{
+        position: sticky;
+        top: 0;
+
+        background-color: purple;
+        color: white;
+        padding: 15px;
+        text-align: center;
+    }
+</style>
+
+<body>
+    <h1>CSS Position property</h1>
+    <div class="section">
+        <h2>1st Position: static</h2>
+        <p> Static is the default position of HTML elements.
+            It follows the normal document flow
+        </p>
+        <div class="static-box">
+            I am a Static box
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>2nd Position: Relative</h2>
+        <p> Relative positioning moves an element
+            from it's orginal position
+        </p>
+        <div class="relative-box">I am a relative box</div>
+    </div>
+
+    <div class="section">
+        <h2>3rd position: Absolute</h2>
+        <p> absolute positioning places an element
+            relative to its nearest positioned parent element
+        </p>
+        <div class="parent">
+            parent element
+            <div class="absolute-box">
+                I am absolute
+            </div>
+        </div>
+    </div>
+    <div class="section">
+        <h2>Position Sticky</h2>
+        <p>To see how sticky positioning works</p>
+        <div class="sticky-box">
+            I am sticky box- scroll the page
+        </div>
+        <p>scroll to observe how sticky works</p>
+
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+        <p>sample content</p>
+
+    </div>
+
+    <div class="fixed">
+        this is a fixed box
+    </div>
+</body>
+
+</html>

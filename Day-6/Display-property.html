@@ -1,0 +1,76 @@
+<!-- Display property 
+ determines how HTML element is displayed
+ -->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Display Property</title>
+</head>
+
+<style>
+    .block {
+        display: block;
+        background-color: lightblue;
+    }
+
+    span {
+        /* display: inline; */
+        background-color: lightgreen;
+    }
+
+    .block1 {
+        display: inline;
+        width: 150px;
+        height: 50px;
+        background-color: aquamarine;
+    }
+
+    .inline-block {
+        display: inline-block;
+        width: 150px;
+        height: 50px;
+        background-color: orange;
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    .block2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+
+    }
+</style>
+
+<body>
+    <h2>Block Elements</h2>
+    <div class="block">block 1</div>
+    <div class="block">block 2</div>
+    <div class="block"> this is normal div</div>
+
+
+    <h2>Inline elements</h2>
+    <span>inline 1</span>
+    <span>inline 2</span>
+
+    <span class="block1">block 1</span>
+    <div class="block1">block 2</div>
+    <div class="block1"> this is normal div</div>
+
+    <h2>Inline Block elements</h2>
+    <div class="inline-block">BOX 1</div>
+    <div class="inline-block">BOX 2</div>
+
+    <h2> Display hidden</h2>
+    <div class="hidden">you cannot see this message</div>
+
+    <div class="block2">block 1</div>
+    <div class="block2">block 2</div>
+    <div class="block2"> this is normal div</div>
+</body>
+
+</html>
