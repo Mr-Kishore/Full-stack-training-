@@ -1,0 +1,124 @@
+<!-- CSS overflow properties 
+ specifies what happens when the content inside an 
+ element exceeds its specified width or height -->
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS overflow properties</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: cadetblue;
+        }
+
+        .container {
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+
+        .box {
+            width: 300px;
+            height: 100px;
+            border: 2px solid black;
+            background-color: lightskyblue;
+            padding: 10px;
+        }
+
+        .visible {
+            overflow: visible;
+        }
+
+        .hidden{
+            overflow: hidden;
+        }
+
+        .scroll{
+            overflow:scroll
+        }
+
+        .auto{
+            overflow: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>
+        CSS OVERFLOW PROPERTIES
+    </h1>
+    <div class="container">
+        <h2>1.overflow: visible</h2>
+        <p>
+            the content is allowed to extend outside the
+            elemtnt's boundary
+        </p>
+        <div class="box visible">
+            This is a long paragraph used to demonstrate the overflow visible property. When the content
+
+            becomes larger than the container, it extends
+            outside the box instead of being hidden
+
+            this is the sevnth day of the session
+            tomorrow is the eighth day
+            and the next day is the nineth
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>2.overflow: hidden</h2>
+        <p>
+            the content is allowed to hide the overflowing elements
+        </p>
+        <div class="box hidden">
+            This is a long paragraph used to demonstrate the overflow hidden property. When the content
+
+            becomes larger than the container, it hides
+            the overflowing contents
+
+            this is the sevnth day of the session
+            tomorrow is the eighth day
+            and the next day is the nineth
+        </div>
+
+        <div class="container">
+        <h2>3.overflow: scroll</h2>
+        <p>
+            the content is allowed to scroll the
+            overflowing elements
+        </p>
+        <div class="box scroll">
+            This is a long paragraph used to demonstrate the overflow scroll property. When the content
+
+            becomes larger than the container, it scrolls
+            the overflowing contents
+
+            this is the sevnth day of the session
+            tomorrow is the eighth day
+            and the next day is the nineth
+        </div>
+
+        <div class="container">
+        <h2>4.overflow: auto</h2>
+        <p>
+            scrollbar appears only if necessary
+        </p>
+        <div class="box auto">
+            This is a long paragraph used to demonstrate the overflow scroll property. When the content
+
+            becomes larger than the container, it scrolls
+            the overflowing contents
+
+            this is the sevnth day of the session
+            tomorrow is the eighth day
+            and the next day is the nineth
+        </div>
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>CSS BOX SHADOWS</title>
+    <style>
+        body {
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: royalblue;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .box {
+            width: 200px;
+            height: 150px;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .shadow1 {
+            /* box-shadow: horizontal vertical blur spread color */
+            box-shadow: 5px 5px grey;
+        }
+
+        .shadow2{
+            box-shadow: 5px 5px 10px grey;
+        }
+
+        .shadow3{
+            box-shadow: 5px 5px 10px 5px gray;
+        }
+
+        .shadow4{
+            box-shadow: 0px 0px 15px 5px blue;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>
+        CSS Box shadow property
+    </h1>
+    <div class="container">
+        <div class="box shadow1">
+            <h3>shadow1</h3>
+            <p>basic shadow</p>
+        </div>
+        <div class="box shadow2">
+            <h3>shadow2</h3>
+            <p>basic shadow</p>
+        </div>
+        <div class="box shadow3">
+            <h3>shadow3</h3>
+            <p>basic shadow</p>
+        </div>
+        <div class="box shadow4">
+            <h3>shadow4</h3>
+            <p>basic shadow</p>
+        </div>
+    </div>
+</body>
+
+</html>
